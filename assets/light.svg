@@ -1,0 +1,246 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="610" viewBox="0 0 1180 610" role="img" aria-label="Fesi — GitHub profile banner">
+  <title>Fesi (@56ix8) — AI Skill Builder</title>
+  <defs>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2563EB">
+        <animate attributeName="stop-color" values="#2563EB;#06B6D4;#10B981;#06B6D4;#2563EB" dur="10s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="50%" stop-color="#06B6D4">
+        <animate attributeName="stop-color" values="#06B6D4;#10B981;#2563EB;#10B981;#06B6D4" dur="10s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#10B981">
+        <animate attributeName="stop-color" values="#10B981;#2563EB;#06B6D4;#2563EB;#10B981" dur="10s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+
+    <linearGradient id="asciiGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="50%" stop-color="#06B6D4"/>
+      <stop offset="100%" stop-color="#059669"/>
+      <animateTransform attributeName="gradientTransform" type="rotate" from="0 0.5 0.5" to="360 0.5 0.5" dur="12s" repeatCount="indefinite"/>
+    </linearGradient>
+
+    <linearGradient id="shimmer" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="48%" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#fff" stop-opacity="0.08"/>
+      <stop offset="52%" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#fff" stop-opacity="0"/>
+      <animate attributeName="x1" values="-120%;100%" dur="5s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="0%;220%" dur="5s" repeatCount="indefinite"/>
+    </linearGradient>
+
+    <linearGradient id="panelEdge" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#06B6D4" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0.45"/>
+    </linearGradient>
+
+    <radialGradient id="glowBlue" cx="18%" cy="28%" r="48%">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#2563EB" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowPurple" cx="82%" cy="18%" r="42%">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#2563EB" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowEmerald" cx="72%" cy="88%" r="36%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="asciiHalo" cx="50%" cy="42%" r="58%">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.08"/>
+      <stop offset="65%" stop-color="#2563EB" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="7" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="textGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="panelShadow" x="-12%" y="-12%" width="124%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="20" flood-color="#000" flood-opacity="0.10"/>
+    </filter>
+    <filter id="noise">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch" result="n"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.02 0" in="n" result="a"/>
+      <feBlend in="SourceGraphic" in2="a" mode="overlay"/>
+    </filter>
+
+    <clipPath id="canvasClip"><rect width="1180" height="610" rx="28" ry="28"/></clipPath>
+    <clipPath id="asciiClip"><rect x="36" y="48" width="392" height="514" rx="16" ry="16"/></clipPath>
+    <clipPath id="termClip"><rect x="456" y="48" width="676" height="514" rx="16" ry="16"/></clipPath>
+
+    <clipPath id="r1"><rect x="492" y="168" height="24" width="0"><animate attributeName="width" values="0;280;280;0;0" keyTimes="0;0.08;0.20;0.24;1" dur="16s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="r2"><rect x="492" y="168" height="24" width="0"><animate attributeName="width" values="0;0;240;240;0;0" keyTimes="0;0.25;0.33;0.45;0.49;1" dur="16s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="r3"><rect x="492" y="168" height="24" width="0"><animate attributeName="width" values="0;0;300;300;0;0" keyTimes="0;0.50;0.58;0.70;0.74;1" dur="16s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="r4"><rect x="492" y="168" height="24" width="0"><animate attributeName="width" values="0;0;280;280;0;0" keyTimes="0;0.75;0.83;0.95;0.99;1" dur="16s" repeatCount="indefinite"/></rect></clipPath>
+  </defs>
+
+  <g clip-path="url(#canvasClip)" filter="url(#noise)">
+    <rect width="1180" height="610" fill="#FFFFFF"/>
+    <rect width="1180" height="610" fill="url(#glowBlue)"/>
+    <rect width="1180" height="610" fill="url(#glowPurple)"/>
+    <rect width="1180" height="610" fill="url(#glowEmerald)"/>
+
+    <g opacity="0.6">
+      <circle cx="120" cy="100" r="1.5" fill="#06B6D4"><animate attributeName="cy" values="100;70;100" dur="7s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.2;1;0.2" dur="7s" repeatCount="indefinite"/></circle>
+      <circle cx="990" cy="160" r="1.3" fill="#3B82F6"><animate attributeName="cy" values="160;130;160" dur="9s" repeatCount="indefinite"/></circle>
+      <circle cx="880" cy="520" r="1.7" fill="#059669"><animate attributeName="cy" values="520;490;520" dur="8s" repeatCount="indefinite"/></circle>
+      <circle cx="300" cy="500" r="1.2" fill="#06B6D4"><animate attributeName="cx" values="300;320;300" dur="11s" repeatCount="indefinite"/></circle>
+      <circle cx="1110" cy="80" r="1.4" fill="#2563EB"><animate attributeName="opacity" values="0.15;0.9;0.15" dur="5s" repeatCount="indefinite"/></circle>
+      <circle cx="540" cy="60" r="1.1" fill="#06B6D4"><animate attributeName="cy" values="60;40;60" dur="6s" repeatCount="indefinite"/></circle>
+      <circle cx="210" cy="320" r="1.2" fill="#3B82F6"><animate attributeName="opacity" values="0.1;0.75;0.1" dur="4s" repeatCount="indefinite"/></circle>
+      <circle cx="720" cy="560" r="1.3" fill="#06B6D4"><animate attributeName="cx" values="720;745;720" dur="10s" repeatCount="indefinite"/></circle>
+    </g>
+
+    <g filter="url(#panelShadow)">
+      <rect x="36" y="48" width="392" height="514" rx="16" fill="#F8FAFC" stroke="url(#panelEdge)" stroke-width="1.2"/>
+      <rect x="36" y="48" width="392" height="514" rx="16" fill="url(#asciiHalo)"/>
+      <path d="M52 48h360a16 16 0 0 1 16 16v36H36V64a16 16 0 0 1 16-16z" fill="#0F172A" opacity="0.03"/>
+      <rect x="36" y="48" width="392" height="514" rx="16" fill="url(#shimmer)" opacity="0.45"/>
+    </g>
+
+    <circle cx="60" cy="72" r="5" fill="#EF4444" opacity="0.85"/>
+    <circle cx="78" cy="72" r="5" fill="#F59E0B" opacity="0.85"/>
+    <circle cx="96" cy="72" r="5" fill="#22C55E" opacity="0.85"/>
+    <text x="118" y="76" fill="#64748B" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="11">ascii://portrait — fesi</text>
+
+    <g clip-path="url(#asciiClip)" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace">
+      <g fill="url(#asciiGrad)" font-size="14" filter="url(#textGlow)">
+        <animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="5s" repeatCount="indefinite"/>
+        <text x="72" y="130" opacity="0">+==================================+<animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.1s" fill="freeze"/></text>
+        <text x="72" y="150" opacity="0">|                                  |<animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.2s" fill="freeze"/></text>
+        <text x="72" y="170" opacity="0">|      ::::::::::::::::::::        |<animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.3s" fill="freeze"/></text>
+        <text x="72" y="190" opacity="0">|      ::   :::::::::::   ::       |<animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.4s" fill="freeze"/></text>
+        <text x="72" y="210" opacity="0">|      ::   ::            ::       |<animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.5s" fill="freeze"/></text>
+        <text x="72" y="230" opacity="0">|      ::   :::::::       ::       |<animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.6s" fill="freeze"/></text>
+        <text x="72" y="250" opacity="0">|      ::   ::            ::       |<animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.7s" fill="freeze"/></text>
+        <text x="72" y="270" opacity="0">|      ::   ::            ::       |<animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.8s" fill="freeze"/></text>
+        <text x="72" y="290" opacity="0">|      ::   ::            ::       |<animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.9s" fill="freeze"/></text>
+        <text x="72" y="310" opacity="0">|      ::::::::::::::::::::        |<animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="1.0s" fill="freeze"/></text>
+        <text x="72" y="330" opacity="0">|                                  |<animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="1.1s" fill="freeze"/></text>
+        <text x="72" y="350" opacity="0">|           [  F E S I  ]          |<animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="1.2s" fill="freeze"/></text>
+        <text x="72" y="370" opacity="0">|             @ 56ix8              |<animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="1.3s" fill="freeze"/></text>
+        <text x="72" y="390" opacity="0">|                                  |<animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="1.4s" fill="freeze"/></text>
+        <text x="72" y="410" opacity="0">|   skill://agents  &gt; building     |<animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="1.5s" fill="freeze"/></text>
+        <text x="72" y="430" opacity="0">|   status ........ online         |<animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="1.6s" fill="freeze"/></text>
+        <text x="72" y="450" opacity="0">|                                  |<animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="1.7s" fill="freeze"/></text>
+        <text x="72" y="470" opacity="0">+==================================+<animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="1.8s" fill="freeze"/></text>
+      </g>
+
+      <text x="232" y="275" text-anchor="middle" font-size="88" font-weight="700" fill="url(#accent)" opacity="0.18" filter="url(#softGlow)" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace">F
+        <animate attributeName="opacity" values="0.12;0.28;0.12" dur="4s" repeatCount="indefinite"/>
+      </text>
+
+      <rect x="36" width="392" height="16" fill="#06B6D4" opacity="0.07">
+        <animate attributeName="y" values="48;546;48" dur="5.5s" repeatCount="indefinite"/>
+      </rect>
+
+      <rect x="340" y="430" width="8" height="14" fill="#06B6D4">
+        <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+
+    <g filter="url(#panelShadow)">
+      <rect x="456" y="48" width="676" height="514" rx="16" fill="#F8FAFC" stroke="url(#panelEdge)" stroke-width="1.2"/>
+      <path d="M472 48h644a16 16 0 0 1 16 16v36H456V64a16 16 0 0 1 16-16z" fill="#0F172A" opacity="0.03"/>
+      <rect x="456" y="48" width="676" height="514" rx="16" fill="url(#shimmer)" opacity="0.35"/>
+    </g>
+
+    <circle cx="480" cy="72" r="5" fill="#EF4444" opacity="0.85"/>
+    <circle cx="498" cy="72" r="5" fill="#F59E0B" opacity="0.85"/>
+    <circle cx="516" cy="72" r="5" fill="#22C55E" opacity="0.85"/>
+    <text x="540" y="76" fill="#64748B" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="11">zsh — fesi@github ~</text>
+
+    <g clip-path="url(#termClip)" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace">
+      <text x="492" y="118" font-size="13">
+        <tspan fill="#059669">➜</tspan><tspan fill="#2563EB"> ~ </tspan><tspan fill="#0F172A">whoami</tspan>
+      </text>
+
+      <text x="492" y="152" fill="#0F172A" font-size="28" font-weight="700" opacity="0">
+        Hi 👋 I'm Fesi
+        <animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="0.25s" fill="freeze"/>
+      </text>
+
+      <g font-size="16" fill="url(#accent)" filter="url(#textGlow)">
+        <text x="492" y="186" clip-path="url(#r1)">AI Skill Builder</text>
+        <text x="492" y="186" clip-path="url(#r2)">Tool Builder</text>
+        <text x="492" y="186" clip-path="url(#r3)">Automation Engineer</text>
+        <text x="492" y="186" clip-path="url(#r4)">Self-taught Builder</text>
+        <rect y="170" width="9" height="18" fill="#06B6D4">
+          <animate attributeName="x" values="492;650;492;620;492;700;492;680;492" keyTimes="0;0.08;0.24;0.33;0.49;0.58;0.74;0.83;1" dur="16s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values="1;0;1" dur="0.85s" repeatCount="indefinite"/>
+        </rect>
+      </g>
+
+      <line x1="492" y1="208" x2="1096" y2="208" stroke="#0F172A" stroke-opacity="0.08"/>
+
+      <g font-size="13.5">
+        <text x="492" y="244" opacity="0">
+          <tspan fill="#64748B">$</tspan><tspan fill="#475569"> location   </tspan><tspan fill="#0F172A">Remote · Working from home</tspan>
+          <animate attributeName="opacity" from="0" to="1" dur="0.4s" begin="0.85s" fill="freeze"/>
+        </text>
+        <text x="492" y="272" opacity="0">
+          <tspan fill="#64748B">$</tspan><tspan fill="#475569"> education  </tspan><tspan fill="#0F172A">Self-taught · Building in public</tspan>
+          <animate attributeName="opacity" from="0" to="1" dur="0.4s" begin="1.15s" fill="freeze"/>
+        </text>
+        <text x="492" y="300" opacity="0">
+          <tspan fill="#64748B">$</tspan><tspan fill="#475569"> focus      </tspan><tspan fill="#0F172A">AI agent skills · Building tools · Learning by shipping</tspan>
+          <animate attributeName="opacity" from="0" to="1" dur="0.4s" begin="1.45s" fill="freeze"/>
+        </text>
+        <text x="492" y="328" opacity="0">
+          <tspan fill="#64748B">$</tspan><tspan fill="#475569"> portfolio  </tspan><tspan fill="#06B6D4">github.com/56ix8</tspan>
+          <animate attributeName="opacity" from="0" to="1" dur="0.4s" begin="1.75s" fill="freeze"/>
+        </text>
+      </g>
+
+      <text x="492" y="376" fill="#64748B" font-size="11" letter-spacing="2.5" opacity="0">
+        SKILLS
+        <animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="2.05s" fill="freeze"/>
+      </text>
+
+      <g opacity="0">
+        <animate attributeName="opacity" from="0" to="1" dur="0.45s" begin="2.25s" fill="freeze"/>
+        <rect x="492" y="392" width="92" height="28" rx="14" fill="#2563EB" fill-opacity="0.08" stroke="#2563EB" stroke-opacity="0.45"/>
+        <text x="538" y="410" text-anchor="middle" fill="#3730A3" font-size="12">AI Agents</text>
+        <rect x="596" y="392" width="148" height="28" rx="14" fill="#06B6D4" fill-opacity="0.06" stroke="#06B6D4" stroke-opacity="0.40"/>
+        <text x="670" y="410" text-anchor="middle" fill="#0E7490" font-size="12">Prompt Engineering</text>
+        <rect x="756" y="392" width="108" height="28" rx="14" fill="#10B981" fill-opacity="0.06" stroke="#10B981" stroke-opacity="0.40"/>
+        <text x="810" y="410" text-anchor="middle" fill="#047857" font-size="12">Skill Design</text>
+        <rect x="876" y="392" width="108" height="28" rx="14" fill="#2563EB" fill-opacity="0.08" stroke="#2563EB" stroke-opacity="0.45"/>
+        <text x="930" y="410" text-anchor="middle" fill="#3730A3" font-size="12">Automation</text>
+        <rect x="492" y="432" width="104" height="28" rx="14" fill="#06B6D4" fill-opacity="0.06" stroke="#06B6D4" stroke-opacity="0.40"/>
+        <text x="544" y="450" text-anchor="middle" fill="#0E7490" font-size="12">JavaScript</text>
+        <rect x="608" y="432" width="80" height="28" rx="14" fill="#10B981" fill-opacity="0.06" stroke="#10B981" stroke-opacity="0.40"/>
+        <text x="648" y="450" text-anchor="middle" fill="#047857" font-size="12">Python</text>
+        <rect x="700" y="432" width="60" height="28" rx="14" fill="#2563EB" fill-opacity="0.08" stroke="#2563EB" stroke-opacity="0.45"/>
+        <text x="730" y="450" text-anchor="middle" fill="#3730A3" font-size="12">Git</text>
+        <rect x="772" y="432" width="84" height="28" rx="14" fill="#06B6D4" fill-opacity="0.06" stroke="#06B6D4" stroke-opacity="0.40"/>
+        <text x="814" y="450" text-anchor="middle" fill="#0E7490" font-size="12">Tooling</text>
+        <rect x="492" y="392" width="92" height="28" rx="14" fill="none" stroke="#3B82F6">
+          <animate attributeName="stroke-opacity" values="0;0.6;0" dur="3s" repeatCount="indefinite"/>
+        </rect>
+      </g>
+
+      <g opacity="0">
+        <animate attributeName="opacity" from="0" to="1" dur="0.45s" begin="2.65s" fill="freeze"/>
+        <text x="492" y="498" fill="#64748B" font-size="11" letter-spacing="2.5">SOCIAL</text>
+        <a href="https://github.com/56ix8" target="_blank">
+          <g transform="translate(492,512)">
+            <rect width="122" height="28" rx="8" fill="#0F172A" fill-opacity="0.04" stroke="#0F172A" stroke-opacity="0.10"/>
+            <path transform="translate(10,5) scale(0.72)" fill="#0F172A" d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58 0-.28-.01-1.04-.02-2.04-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.33-1.76-1.33-1.76-1.09-.74.08-.73.08-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.83 2.8 1.3 3.49 1 .11-.78.42-1.3.76-1.6-2.66-.3-5.46-1.33-5.46-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23.96-.27 1.98-.4 3-.4s2.04.13 3 .4c2.29-1.55 3.3-1.23 3.3-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.8 5.62-5.48 5.92.43.37.81 1.1.81 2.23 0 1.6-.01 2.9-.01 3.29 0 .32.21.7.82.58C20.56 21.8 24 17.3 24 12 24 5.37 18.63 0 12 0z"/>
+            <text x="40" y="18" fill="#0F172A" font-size="12">@56ix8</text>
+          </g>
+        </a>
+      </g>
+    </g>
+
+    <rect x="1.5" y="1.5" width="1177" height="607" rx="28" fill="none" stroke="url(#accent)" stroke-opacity="0.32" stroke-width="1.5"/>
+  </g>
+</svg>
+
