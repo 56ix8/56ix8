@@ -10,7 +10,7 @@
 
 ### About
 
-Hi, I'm **Fesi** self-taught builder focused on **AI agent skills**, tooling, and automation.
+I'm **Fesi**, self-taught builder focused on **AI agent skills**, tooling, and automation.
 I design skills and workflows that make AI agents more capable in real work.
 
 - **Focus:** AI agent skills · Building tools · Learning by shipping
